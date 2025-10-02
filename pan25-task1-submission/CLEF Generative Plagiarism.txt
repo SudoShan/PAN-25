@@ -1,0 +1,19 @@
+CLEF Generative Plagiarism
+
+1. To check for difference in distribution between Train and Test data
+- Used TF-IDF Vectorisation and Random Forest to predict 0 (Train) 1 (Test)
+- The ROC-AUC score is used to find significant difference
+- Adversarial Validation ROC-AUC: 0.5175162878102219
+
+2. Light clean the dataset to preserve stylometric features
+
+3. Extract Stylometric Features 
+
+4. Extract CLS Embeddings
+- The model used is microsoft/deberta-v3-small
+
+5. Combine Stylometric and CLS into a single Vector
+
+6. Feed this into two classifiers
+- Logistic Regression and XGBoost
+- We then use a soft ensemble technique with a threshold of 0.5

@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+xgboost
+transformers
+torch
+textstat
+spacy
+tqdm
+joblib
